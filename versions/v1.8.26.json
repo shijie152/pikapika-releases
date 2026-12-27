@@ -1,0 +1,20 @@
+{
+  "versionCode": 94295147,
+  "versionName": "1.8.26",
+  "notes": "## WebDAV 共享书架修复\n\n- 修复部分 Android 设备从云端下载多页书籍时，解压完成后仍因本地数据库写入失败而无法导入的问题。\n- 更新后，请在共享书架重新选择之前失败的书籍并下载，无需重新上传。\n- 海信 A5 Pro 请使用 app-arm64-v8a-release.apk，可直接覆盖安装 v1.8.25。\n\n## 其他平台\n\n- macOS 适用于 Apple 芯片，采用临时签名，未经 Apple 公证。\n- Windows 和 Linux 适用于 x86_64。Windows 请完整解压 ZIP，Linux 请赋予 AppImage 执行权限。\n- iPhone 和 iPad 共用未签名 IPA，需要自行签名安装。",
+  "apks": {
+    "arm64-v8a": {
+      "size": 59316572,
+      "sha256": "0e9cdbb2141b075025044c5e3c3f67a9f08506d5fad37b7562c122f84889e4c3"
+    },
+    "armeabi-v7a": {
+      "size": 56945422,
+      "sha256": "d5a91906d40212af3d48002e57c16ce8783b90fb71932b4f7c51fc41a83712df"
+    },
+    "x86_64": {
+      "size": 61999445,
+      "sha256": "4267e60797486ce4096304b6f246846603f6d1fda885218d6d329b3ab8c1aebf"
+    }
+  },
+  "revision": "9d896dc66d992964ca0fd9c6c6cceb405c925af5"
+}
